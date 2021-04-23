@@ -135,6 +135,57 @@ Response:
 Other Status Codes:  
 `401 Unauthorised`: When a user id is not provided  
 `400 Bad Request`: When the trip id is invalid 
+
+## Update a Trip
+The following API endpoint updates a trip then given a trip id.  
+Endpoint: `/api/trips/:id`  
+Method: `PUT`
+
+Request Body:
+| Parameter   |    Type     |    Description      |
+| ----------- | ----------- |----------------------
+| userID      | string      | A string representation of the user's unique id
+| trip      | Trip     | A JSON Object representing a Trip
+
+_Example_  
+`PUT /api/trips/6080fa3937162e376c9e7271`  
+
+Request Body:  
+```json
+{
+    "userID": "USER2",
+    "trip": {
+        "_id": "6080fa3937162e376c9e7271",
+        "title": "Trip 1",
+        "description": "First ever trip",
+        "stops": [
+            {
+                "_id": "6080fa3937162e376c9e726e",
+                "locationName": "Sky City",
+                "startDate": "2021-04-01T00:00:00.000Z",
+                "lat": "-36.8488",
+                "lng": "174.7617",
+                "timeSpent": 5
+            },
+            {
+                "_id": "6080fa3937162e376c9e726f",
+                "locationName": "UOA",
+                "lat": "-36.8523",
+                "lng": "174.7691",
+                "timeSpent": 1
+            }
+        ],
+
+}
+```
+
+Response:  
+`204 No Content`
+
+Other Status Codes:    
+`401 Unauthorised`: When a user id is not provided  
+`404 Not Found`: When a trip with a given id does not exist  
+`400 Bad Request`: When the trip id is invalid     
   
 
  
