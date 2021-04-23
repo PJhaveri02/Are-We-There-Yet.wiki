@@ -9,7 +9,7 @@ Request Body:
 | userID      | string      | A string representation of the user's unique id
 
 _Example_  
-`/api/trips`  
+`GET /api/trips`  
 
 Request Body:  
 ```json
@@ -54,7 +54,7 @@ Other Status Codes:
 `401 Unauthorised`: When a user id is not provided  
 
 
-## Retrieve a User's Single Strip
+## Retrieve a Single Trip
 The following API endpoint gets one trip associated with a particular user when given a trip id.  
 Endpoint: `/api/trips/:id`  
 Method: `GET`
@@ -65,7 +65,7 @@ Request Body:
 | userID      | string      | A string representation of the user's unique id
 
 _Example_  
-`/api/trips/6080fa3937162e376c9e7270`  
+`GET /api/trips/6080fa3937162e376c9e7270`  
 
 Request Body:  
 ```json
@@ -107,4 +107,34 @@ Response:
 Other Status Codes:  
 `401 Unauthorised`: When a user id is not provided  
 `404 Not Found`: When a trip with a given id does not exist  
+`400 Bad Request`: When the trip id is invalid
+
+## Delete a Trip
+The following API endpoint deletes a user's trip when given a trip id.  
+Endpoint: `/api/trips/:id`  
+Method: `DELETE`
+
+Request Body:
+| Parameter   |    Type     |    Description      |
+| ----------- | ----------- |----------------------
+| userID      | string      | A string representation of the user's unique id
+
+_Example_  
+`DELETE /api/trips/6080fa3937162e376c9e7270`  
+
+Request Body:  
+```json
+{
+    "userID": "USER2"
+}
+``` 
+
+Response:  
+`204 No Content`
+
+Other Status Codes:  
+`401 Unauthorised`: When a user id is not provided  
+`400 Bad Request`: When the trip id is invalid 
+  
+
  
