@@ -1,3 +1,7 @@
+# Trips  
+The following API endpoints are called using: `http://localhost:3001`
+
+
 ## Get All of the User's Trips
 The following API endpoint gets all trips associated with a particular user.  
 Endpoint: `/api/trips`  
