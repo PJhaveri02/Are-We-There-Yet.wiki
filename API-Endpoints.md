@@ -1,5 +1,5 @@
 ## Get All of the User's Trips
-The following API endpoint gets all trips associated to a particular user.  
+The following API endpoint gets all trips associated with a particular user.  
 Endpoint: `/api/trips`  
 Method: `GET`
 
@@ -54,3 +54,7 @@ Other Status Codes:
 `401 Unauthorised`: When a user id is not provided  
 
 
+## Retrieve a User's Single Strip
+The following API endpoint gets one trip associated with a particular user when given a trip id.  
+Endpoint: `/api/trips/:id`  
+Method: `GET`
