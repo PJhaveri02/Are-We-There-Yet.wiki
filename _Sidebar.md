@@ -1,0 +1,4 @@
+**Backend**
+
+* [Database Schema](https://github.com/PJhaveri02/Are-We-There-Yet/wiki/Database-Schema)
+* [API Endpoints](https://github.com/PJhaveri02/Are-We-There-Yet/wiki/API-Endpoints)
