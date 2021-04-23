@@ -1,4 +1,56 @@
 ## Get All of the User's Trips
 The following API endpoint gets all trips associated to a particular user.  
 Endpoint: `/api/trips`  
-Method: `GET`  
+Method: `GET`
+
+Request Body:
+| Parameter   |    Type     |    Description      |
+| ----------- | ----------- |----------------------
+| userID      | string      | A string representation of the user's unique id
+
+_Example_  
+`/api/trips`  
+
+Request Body:  
+```json
+{
+    "userID": "USER2"
+}
+```
+
+Response:  
+`200 OK`
+```json
+[
+    {
+        "_id": "6080fa3937162e376c9e7270",
+        "title": "USA",
+        "stops": [
+            {
+                "_id": "6080fa3937162e376c9e7271",
+                "locationName": "LA",
+                "startDate": "2021-12-01T00:00:00.000Z",
+                "lat": "34.0522",
+                "lng": "-118.2437",
+                "timeSpent": 10
+            },
+            {
+                "_id": "6080fa3937162e376c9e7272",
+                "locationName": "Las Vegas",
+                "lat": "36.1699",
+                "lng": "-115.1398",
+                "timeSpent": 5
+            }
+        ],
+        "userID": "USER2",
+        "__v": 0,
+        "createdAt": "2021-04-22T04:23:21.582Z",
+        "updatedAt": "2021-04-22T04:23:21.582Z"
+    }
+]
+```
+
+Other Status Codes:  
+`401 Unauthorised`: When a user id is not provided  
+
+
