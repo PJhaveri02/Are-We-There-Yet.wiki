@@ -155,12 +155,10 @@ Request Body:
 {
     "userID": "USER2",
     "trip": {
-        "_id": "6080fa3937162e376c9e7271",
         "title": "Trip 1",
         "description": "First ever trip",
         "stops": [
             {
-                "_id": "6080fa3937162e376c9e726e",
                 "locationName": "Sky City",
                 "startDate": "2021-04-01T00:00:00.000Z",
                 "lat": "-36.8488",
@@ -168,7 +166,6 @@ Request Body:
                 "timeSpent": 5
             },
             {
-                "_id": "6080fa3937162e376c9e726f",
                 "locationName": "UOA",
                 "lat": "-36.8523",
                 "lng": "174.7691",
@@ -185,7 +182,53 @@ Response:
 Other Status Codes:    
 `401 Unauthorised`: When a user id is not provided  
 `404 Not Found`: When a trip with a given id does not exist  
-`400 Bad Request`: When the trip id is invalid     
+`400 Bad Request`: When the trip id is invalid  
+
+## Create a Trip
+The following API endpoint creates a new trip.  
+Endpoint: `/api/trips/`  
+Method: `POST`
+
+Request Body:
+| Parameter   |    Type     |    Description      |
+| ----------- | ----------- |----------------------
+| userID      | string      | A string representation of the user's unique id
+| trip      | Trip     | A JSON Object representing a Trip
+
+_Example_  
+`POST /api/trips/`
+
+Request Body:  
+```json
+{
+    "userID": "USER2",
+    "trip": {
+        "title": "Trip 2",
+        "description": "Adding a new Trip",
+        "stops": [
+            {
+                "locationName": "Sky City",
+                "startDate": "2021-04-01T00:00:00.000Z",
+                "lat": "-36.8488",
+                "lng": "174.7617",
+                "timeSpent": 5
+            },
+            {
+                "locationName": "UOA",
+                "lat": "-36.8523",
+                "lng": "174.7691",
+                "timeSpent": 1
+            }
+        ],
+
+}
+```  
+
+Response:  
+`201 Created`
+
+Other Status Codes:      
+`401 Unauthorised`: When a user id is not provided   
   
 
  
