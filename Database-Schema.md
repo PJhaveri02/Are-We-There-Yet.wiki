@@ -5,8 +5,8 @@ The following is a MongoDB schema of a **stop**:
   startDate: Date,
   locationName: String,
   timeSpent: Number,
-  lat: String,
-  lng: String,
+  lat: Number,
+  lng: Number,
 }
 ```
 
