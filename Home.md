@@ -1,1 +1,1 @@
-Welcome to the Are-We-There-Yet wiki!
+Welcome to the Are-We-There-Yet Wiki!
