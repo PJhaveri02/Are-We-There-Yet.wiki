@@ -31,6 +31,6 @@
 * Daniel: create high-fidelity using figma
 * Pranay: create the backend database using MongoDB
 * Kenny: create the map and scrollbar
-Next team meeting: 12th April 2021
+* Next team meeting: 12th April 2021
 
 
