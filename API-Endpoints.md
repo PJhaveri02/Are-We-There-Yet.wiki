@@ -7,20 +7,13 @@ The following API endpoint gets all trips associated with a particular user.
 Endpoint: `/api/trips`  
 Method: `GET`
 
-Request Body:
+Query Parameter:
 | Parameter   |    Type     |    Description      |
 | ----------- | ----------- |----------------------
 | userID      | string      | A string representation of the user's unique id
 
 _Example_  
-`GET /api/trips`  
-
-Request Body:  
-```json
-{
-    "userID": "USER2"
-}
-```
+`GET /api/trips?userID=USER2`  
 
 Response:  
 `200 OK`
@@ -63,20 +56,13 @@ The following API endpoint gets one trip associated with a particular user when 
 Endpoint: `/api/trips/:id`  
 Method: `GET`
 
-Request Body:
+Query Parameter:
 | Parameter   |    Type     |    Description      |
 | ----------- | ----------- |----------------------
 | userID      | string      | A string representation of the user's unique id
 
 _Example_  
-`GET /api/trips/6080fa3937162e376c9e7270`  
-
-Request Body:  
-```json
-{
-    "userID": "USER2"
-}
-```
+`GET /api/trips/6080fa3937162e376c9e7270?userID=USER2`  
 
 Response:  
 `200 OK`
