@@ -8,7 +8,7 @@
 * Review sprint 1
 * Discuss Sprint 2
 
-## Minutes
+## Meeting Minutes
 ### Sprint 2
 * Sprint 2 is from 12th April to 19th April
    * Goals for Sprint 2
