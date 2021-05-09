@@ -2,7 +2,7 @@
 
 **Present**Everyone
 
-**Absent** - 
+**Absent** None
 
 ## Agenda:
 * Sprint 2 details
