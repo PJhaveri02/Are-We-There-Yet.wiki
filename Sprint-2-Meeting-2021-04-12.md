@@ -4,17 +4,17 @@
 
 **Absent** None
 
-## Agenda:
+## Agenda
 * Sprint 2 details
 
-## Minutes:
+## Minutes
 ### Sprint 2
 * Integrated map
   * Briefly checkout leaflet API
   * Open street maps doesn't do street view, therefore we use Google Maps
 * We need to allow users to select locations
 * We need to allow users to create stops within trips
-### To Do
+### To Do:
 * Trip component (Daniel)
   * Create new trip
   * Add stop (search with Google Places API)
