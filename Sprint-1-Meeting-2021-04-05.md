@@ -4,12 +4,12 @@
 
 **Absent:** None
 
-## Agenda:
+## Agenda
 * Project roadmap
   * When to start development
   * What to do in the first sprint
 
-## Minutes:
+## Minutes
 * Sprint 1 is 5 April to 12 April (1 week)
 * Goals for sprint 1:
   * Dummy front end, look and feel
